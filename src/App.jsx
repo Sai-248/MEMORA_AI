@@ -666,7 +666,7 @@ function App() {
 
     try {
       const response = await fetch(
-       "https://memora-ai-backend-mc1e.onrender.com/api/learning-path"
+       "https://memora-ai-backend-mc1e.onrender.com/api/learning-path",
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },
@@ -785,7 +785,7 @@ function App() {
 
     try {
       const response = await fetch(
-        "http://127.0.0.1:5000/api/challenge",
+        "http://https://memora-ai-backend-mc1e.onrender.com/api/challenge",
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },
@@ -1076,7 +1076,7 @@ function App() {
 
     try {
       const response = await fetch(
-        "http://127.0.0.1:5000/api/learn",
+        "http://https://memora-ai-backend-mc1e.onrender.com/api/learn",
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },
@@ -1118,7 +1118,7 @@ function App() {
 
     try {
       const response = await fetch(
-        "http://127.0.0.1:5000/api/visual-learn",
+        "http://https://memora-ai-backend-mc1e.onrender.com/api/visual-learn",
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },
@@ -1235,7 +1235,7 @@ function App() {
 
     try {
       const response = await fetch(
-        "http://127.0.0.1:5000/api/voice-ask",
+        "http://https://memora-ai-backend-mc1e.onrender.com/api/voice-ask",
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },
@@ -1329,7 +1329,7 @@ function App() {
 
     try {
       const response = await fetch(
-        "http://127.0.0.1:5000/api/video-lesson",
+        "http://https://memora-ai-backend-mc1e.onrender.com/api/video-lesson",
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },
