@@ -666,7 +666,7 @@ function App() {
 
     try {
       const response = await fetch(
-        "http://127.0.0.1:5000/api/learning-path",
+       "https://memora-ai-backend-mc1e.onrender.com/api/learning-path"
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },
