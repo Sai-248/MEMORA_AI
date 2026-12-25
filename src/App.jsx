@@ -785,7 +785,7 @@ function App() {
 
     try {
       const response = await fetch(
-        "http://https://memora-ai-backend-mc1e.onrender.com/api/challenge",
+        "https://memora-ai-backend-mc1e.onrender.com/api/challenge",
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },
@@ -1076,7 +1076,7 @@ function App() {
 
     try {
       const response = await fetch(
-        "http://https://memora-ai-backend-mc1e.onrender.com/api/learn",
+        "https://memora-ai-backend-mc1e.onrender.com/api/learn",
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },
@@ -1118,7 +1118,7 @@ function App() {
 
     try {
       const response = await fetch(
-        "http://https://memora-ai-backend-mc1e.onrender.com/api/visual-learn",
+        "https://memora-ai-backend-mc1e.onrender.com/api/visual-learn",
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },
@@ -1235,7 +1235,7 @@ function App() {
 
     try {
       const response = await fetch(
-        "http://https://memora-ai-backend-mc1e.onrender.com/api/voice-ask",
+        "https://memora-ai-backend-mc1e.onrender.com/api/voice-ask",
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },
@@ -1329,7 +1329,7 @@ function App() {
 
     try {
       const response = await fetch(
-        "http://https://memora-ai-backend-mc1e.onrender.com/api/video-lesson",
+        "https://memora-ai-backend-mc1e.onrender.com/api/video-lesson",
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },
